@@ -1,0 +1,20 @@
+# Dependências da Parte 1 — Pipeline de Machine Learning Clássico
+# Instalação: python -m pip install -r requirements.txt
+
+# Manipulação e análise de dados
+numpy>=1.26,<3.0
+pandas>=2.1,<3.0
+
+# Visualização
+matplotlib>=3.8,<4.0
+seaborn>=0.13,<1.0
+
+# Machine Learning e pré-processamento
+scikit-learn>=1.4,<2.0
+
+# Notebooks
+jupyterlab>=4.0,<5.0
+ipykernel>=6.29,<7.0
+
+# Leitura de arquivos Excel (caso utilizada na exploração dos dados)
+openpyxl>=3.1,<4.0
